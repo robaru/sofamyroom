@@ -32,6 +32,12 @@ SofaMyRoom - Home
 
    C API reference <c_api>
 
+.. toctree::
+   :caption: Project
+   :maxdepth: 1
+
+   History <history>
+
 
 Indices and tables
 ======================================
