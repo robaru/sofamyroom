@@ -84,9 +84,12 @@ sdist.exclude = [
     ".claude/",
 ]
 
+# the version lives in one place, src/build.h, shared by the C library,
+# the command-line tool, the MEX file and this package
 [tool.scikit-build.metadata.version]
 provider = "scikit_build_core.metadata.regex"
-input = "python/pysofamyroom/__init__.py"
+input = "src/build.h"
+regex = '#define SOFAMYROOM_VERSION "(?P<value>[^"]+)"'
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

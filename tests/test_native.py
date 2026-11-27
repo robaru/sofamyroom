@@ -9,7 +9,8 @@ from pysofamyroom._native import simulate_text
 
 def test_versions():
     assert re.match(r"\d+\.\d+\.\d+", pysofamyroom.__version__)
-    assert pysofamyroom.library_version().startswith("1.")
+    # one version string (src/build.h) for the C library and the package
+    assert pysofamyroom.__version__ == pysofamyroom.library_version()
 
 
 def test_simulate_text_shape(sample_setup_text):

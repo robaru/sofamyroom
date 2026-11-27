@@ -23,6 +23,7 @@ Example
 
 from __future__ import annotations
 
+from importlib import metadata as _metadata
 from os import PathLike
 from pathlib import Path
 
@@ -46,7 +47,8 @@ from pysofamyroom.roomsetup import (
     read_setup,
 )
 
-__version__ = "1.0.0"
+# set at build time from src/build.h (see pyproject.toml)
+__version__ = _metadata.version("pysofamyroom")
 
 __all__ = [
     "SURFACES",
