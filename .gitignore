@@ -10,6 +10,7 @@ sofamyroom*.mex*.pdb
 src/docsrc/sphinx/_build
 data/*.sofa
 PLAN.md
+2026-10_maintenance_updates_changes.md
 manuscript.pdf
 .claude/
 output_receiver_*.wav
