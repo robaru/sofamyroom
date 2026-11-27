@@ -40,5 +40,6 @@ CI: `.github/workflows/python.yml` (tests, cibuildwheel, PyPI on `v*` tags) and
 ## Rules
 
 - Commit after each completed step, one logical change per commit, with a short prefix (`build:`, `test:`, `docs:`, `fix:`, `ci:`). Pushing is the user's call.
+- Work on `develop`; `master` is protected and only changes through a release pull request (rebase merge, then a `vX.Y.Z` tag, which uploads to PyPI). The version lives only in `src/build.h`; release steps are in `CONTRIBUTING.md`, changes in `HISTORY.rst`.
 - Changes that alter simulated output must be opt-in options defaulting to the old behaviour. Check the default output stays byte-identical (md5 of `output_receiver_0.wav` from `data/sampleroomsetup.txt`) and document new options in `src/docsrc/sphinx/README.md` / `vignettes/params.rst`.
 - Keep C code warning-free under `-Wall -Wextra`. Python follows ruff config in `pyproject.toml` (numpy docstrings, line length 79).
